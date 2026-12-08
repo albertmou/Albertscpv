@@ -7,10 +7,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&height=45&lines=Backend+Student+%40+Oracle+Next+Education;UI%2FUX+Designer+%26+Frontend+Developer;Always+learning+new+things+%F0%9F%9A%80" alt="typing" />
 </a>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/followers.svg" alt="GitHub followers" />
-
 </div>
 
 <br/>
@@ -72,26 +68,6 @@ motto:     "Always learning new things"
     </td>
   </tr>
 </table>
-
-<br/>
-
-<!-- ═══════════════════════ STATS ═══════════════════════ -->
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/stats.svg" alt="Christopher Monge - GitHub stats" />
-<img height="165" src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/top-langs.svg" alt="Christopher Monge - most used languages" />
-
-<br/>
-
-<img height="165" src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/streak.svg" alt="Christopher Monge - contribution streak" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/activity.svg" width="95%" alt="Christopher Monge - contribution activity" />
-
-</div>
 
 <br/>
 
