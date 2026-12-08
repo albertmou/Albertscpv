@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Albertscpv/Albertscpv/main/assets/followers.svg" alt="GitHub followers" />
+<img src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/followers.svg" alt="GitHub followers" />
 
 </div>
 
@@ -80,16 +80,16 @@ motto:     "Always learning new things"
 
 <div align="center">
 
-<img height="165" src="https://raw.githubusercontent.com/Albertscpv/Albertscpv/main/assets/stats.svg" alt="Christopher Monge - GitHub stats" />
-<img height="165" src="https://raw.githubusercontent.com/Albertscpv/Albertscpv/main/assets/top-langs.svg" alt="Christopher Monge - most used languages" />
+<img height="165" src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/stats.svg" alt="Christopher Monge - GitHub stats" />
+<img height="165" src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/top-langs.svg" alt="Christopher Monge - most used languages" />
 
 <br/>
 
-<img height="165" src="https://raw.githubusercontent.com/Albertscpv/Albertscpv/main/assets/streak.svg" alt="Christopher Monge - contribution streak" />
+<img height="165" src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/streak.svg" alt="Christopher Monge - contribution streak" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Albertscpv/Albertscpv/main/assets/activity.svg" width="95%" alt="Christopher Monge - contribution activity" />
+<img src="https://raw.githubusercontent.com/albertmou/Albertscpv/main/assets/activity.svg" width="95%" alt="Christopher Monge - contribution activity" />
 
 </div>
 
@@ -100,7 +100,7 @@ motto:     "Always learning new things"
 
 <div align="center">
 
-<a href="https://github.com/albertscpv">
+<a href="https://github.com/albertmou">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 

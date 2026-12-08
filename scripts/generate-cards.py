@@ -275,7 +275,7 @@ def main():
         token = os.environ.get("GITHUB_TOKEN")
         if not token:
             raise SystemExit("GITHUB_TOKEN is not set")
-        user = fetch(os.environ.get("PROFILE_USER", "albertscpv"), token)
+        user = fetch(os.environ.get("PROFILE_USER", "albertmou"), token)
 
     os.makedirs(OUT, exist_ok=True)
     for name, svg in (("stats", stats_card(user)),

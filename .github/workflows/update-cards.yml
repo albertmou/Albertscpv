@@ -36,10 +36,14 @@ jobs:
       - name: Render cards from the GitHub API
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PROFILE_USER: albertscpv
+          # Derived from the repository, so a future owner rename cannot
+          # leave a stale login behind here again.
+          PROFILE_USER: ${{ github.repository_owner }}
         run: ./scripts/generate-cards.py
 
       - name: Download cards
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
         run: ./scripts/fetch-cards.sh
 
       - name: Commit refreshed cards

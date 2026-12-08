@@ -14,7 +14,7 @@
 
 set -uo pipefail
 
-USER=albertscpv
+USER=${PROFILE_USER:-albertmou}
 OUT=assets
 MIN_BYTES=300
 
